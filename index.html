@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="focus-error">O'yinni davom ettirish uchun bu yerga bosing</div>
+        
+        <div id="test-screen">
+            <div id="stats-bar">
+                <div id="timer">30</div>
+            </div>
+            
+            <div id="caret"></div>
+            <div id="words-wrapper" tabindex="0"></div>
+            <input type="text" id="hidden-input" autocomplete="off" autofocus>
+        </div>
+
+
+        <div id="result-screen">
+            <h1>NATIJA</h1>
+            <div class="stats-boxes">
+                <div class="stat-box">
+                    <span class="label">wpm (Tezlik)</span>
+                    <span class="value" id="res-wpm">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">accuracy (Aniqlik)</span>
+                    <span class="value" id="res-acc">0%</span>
+                </div>
+            </div>
+            <button class="restart-btn" onclick="resetGame()">Qaytadan boshlash (F5)</button>
+        </div>
+<script src="./script.js"></script>
+</body>
+</html>
